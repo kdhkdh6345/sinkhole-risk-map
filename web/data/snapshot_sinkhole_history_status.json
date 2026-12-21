@@ -1,5 +1,5 @@
 {
- "tried_at": "2026-12-21T10:47:53+09:00",
- "ok": false,
- "message": "수집 실패 (RuntimeError: 목록 응답 없음 (resultCode=-; 오류=[\"2018: ConnectTimeout HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/undergroundsafetyinfo01/getSubsidenceList01?serviceKey=\", \"2019: ConnectTimeout HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/undergroundsafetyinfo01/getSubsidenceList01?serviceKey=\"])) — 기존 파일 유지"
+ "tried_at": "2026-12-21T16:57:48+09:00",
+ "ok": true,
+ "message": "전국 1444건 중 서울 162건 (동 단위 127건, 새 상세조회 21건, 상세조회 실패 3건), 격자 96개, 동 84곳 / 상세조회 실패 원인 예: ['ConnectionError', 'SSLError'] / 목록 실패 연도: [\"2020: ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\", \"2021: ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\"]"
 }
