@@ -1,5 +1,5 @@
 {
- "tried_at": "2026-12-22T02:45:46+09:00",
+ "tried_at": "2026-12-22T08:52:21+09:00",
  "ok": false,
  "message": "수집 실패 (RuntimeError: 목록 응답 없음 (resultCode=-; 오류=[\"2018: ConnectTimeout HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/undergroundsafetyinfo01/getSubsidenceList01?serviceKey=\", \"2019: ConnectTimeout HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/undergroundsafetyinfo01/getSubsidenceList01?serviceKey=\"])) — 기존 파일 유지"
 }
