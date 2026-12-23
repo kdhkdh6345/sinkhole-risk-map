@@ -1,5 +1,5 @@
 {
- "tried_at": "2026-12-24T02:49:45+09:00",
+ "tried_at": "2026-12-24T07:20:36+09:00",
  "ok": true,
- "message": "전국 1361건 중 서울 143건 (동 단위 111건, 새 상세조회 4건, 상세조회 실패 4건), 격자 87개, 동 75곳 / 상세조회 실패 원인 예: ['ConnectionError'] / 목록 실패 연도: [\"2020: ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\", \"2021: ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\", \"2026: ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\"]"
+ "message": "전국 1345건 중 서울 158건 (동 단위 123건, 새 상세조회 19건, 상세조회 실패 4건), 격자 94개, 동 82곳 / 상세조회 실패 원인 예: ['ConnectionError', 'SSLError'] / 목록 실패 연도: [\"2020: ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\", \"2021: ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\"]"
 }
