@@ -1,5 +1,5 @@
 {
- "tried_at": "2026-12-26T00:57:20+09:00",
+ "tried_at": "2026-12-26T06:10:54+09:00",
  "ok": false,
  "message": "수집 실패 (RuntimeError: 목록 응답 없음 (resultCode=-; 오류=['2018: RuntimeError HTTP 503 응답=\\'{\\\\n  \"OpenAPI_ServiceResponse\": {\\\\n    \"cmmMsgHeader\": {\\\\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\\\\n      \"returnAuthMsg\": \"서비스 연결실패 에러\",\\\\', '2019: RuntimeError HTTP 503 응답=\\'{\\\\n  \"OpenAPI_ServiceResponse\": {\\\\n    \"cmmMsgHeader\": {\\\\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\\\\n      \"returnAuthMsg\": \"서비스 연결실패 에러\",\\\\'])) — 기존 파일 유지"
 }
