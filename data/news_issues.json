@@ -1,11 +1,40 @@
 {
   "issues": [
     {
-      "title": "[안내] 현재 실시간으로 보고된 주요 지반침하 뉴스가 없습니다.",
-      "link": "#",
-      "description": "최근 30일간 '싱크홀' 관련 주요 보도가 없습니다.",
-      "type": "weather"
+      "title": "지자체 ‘책임 핑퐁’ 차단해 땅꺼짐 사고 막는다. 부승찬 의원, ‘지하안전법’ 개정안 대표발의 - 검경일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYeG5oU0I3Ql9YbV8zMUlPTHBlNF94dUFsckxCVmdEcUpZRGd6TERIWC1GdmFLZGdScWswcDd4RUdrcnJXaFNOUkc3YXpZWHJzeW81eEZJQXk1Rk1nU2hVeXBBZFJyU0k?oc=5",
+      "description": "검경일보 · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "‘땅꺼짐’ 사고 재발 막는다…지자체 안전조치 명령·이행점검 의무화 추진 - https://www.newscenterkorea.com/",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55b05SZjF6ckFhT3V3QVdVRDR3VkF1MWZxbk85UHI5VTlRRmlZNGJIVUVXZ3ZQWk5MQ1BESWdiZ2pGRTc4d09UQjd0MXM2ZFViVHBZMXQ3SjFmXzNBSlp4ckxaSlZ2V0JrVWwxMGpSMDljZw?oc=5",
+      "description": "https://www.newscenterkorea.com/ · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "부승찬 의원, 땅꺼짐 사고 예방 법안 대표발의…지자체 안전조치 명령·이행점검 의무화 - 월드장애인사랑뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wdU0xYjR6UUFDdWJCY2QyMDA2MlQ3M0FVWHVWNmwwWi1tblYxQXoxOC1VZ25lcFRJMWVRUTM4ZEdfWTBlT0E2dGlPMV8tWnpESndKbDJTOHF1enlmVjhSbXFxWEdoZEdEeTkwYzJWOA?oc=5",
+      "description": "월드장애인사랑뉴스 · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "부승찬 의원, 땅꺼짐 방지 '지하안전관리 특별법' 개정안 발의 - 수도권지역뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RdW04bE13N0J4Y2tKSzU3VV9mWDFoZzFpclV4dUJMeEpPUXB1QjhTcUxBNUFWS25IQmJ1UXdUU1RkSTY5WmNuMTZZLW1UNkJOaGRjVldKeDYzM3NQck5oRmF6Xzh3Y045?oc=5",
+      "description": "수도권지역뉴스 · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "전국 지반침하 사고 54% 감소…터널·굴착공사 부실 사고도 8건서 2건으로 - 한국안전신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KMFRPaFV6SV9rcjE4bWR6QnRBRV9vbUYzdzN4ZDdtR0dPOEpSNjZuOGlyZ2RYQWFMSk9wZ3JBMkhfVGNmWWhVNkJpM3RJN0JwRHJQSS1FYVpwOUJnYVRKLXFtNV9ZY0Q4?oc=5",
+      "description": "한국안전신문 · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
     }
   ],
-  "updated_at": "2026-12-31T10:01:23.980968"
+  "updated_at": "2026-12-31T17:49:18.528637"
 }
