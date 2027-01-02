@@ -1,11 +1,40 @@
 {
   "issues": [
     {
-      "title": "[안내] 현재 실시간으로 보고된 주요 지반침하 뉴스가 없습니다.",
-      "link": "#",
-      "description": "최근 30일간 '싱크홀' 관련 주요 보도가 없습니다.",
-      "type": "weather"
+      "title": "폭풍우로 인해 발생한 싱크홀 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15SnZrRExJalBoRTJpaV9neDA0a19vOXJYTTZDNDlHSmMzY0lzTkZ3UklyMG52SVlIcXc0ejhSMEtzQjZpdnE3ZGNGVU1xVXl5ZFNmMV90amFYM2Rpd2licEJ3QURhcHUzTlc2WThrazl2dlloOHJJMNIBeEFVX3lxTE15SnZrRExJalBoRTJpaV9neDA0a19vOXJYTTZDNDlHSmMzY0lzTkZ3UklyMG52SVlIcXc0ejhSMEtzQjZpdnE3ZGNGVU1xVXl5ZFNmMV90amFYM2Rpd2licEJ3QURhcHUzTlc2WThrazl2dlloOHJJMA?oc=5",
+      "description": "뉴시스 · 2027-01-02 — 클릭하여 원문을 확인하세요.",
+      "date": "2027-01-02",
+      "type": "news"
+    },
+    {
+      "title": "석촌호수 인근 ‘싱크홀’ 원인 조사…160t 다시 파낸다 - JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Hc3RMQWdmQmFyRnBMYmNfcWJ4Sk9mbzlYd1N5bVJvZGIyUlFmYzJ5YXliS0VnSDJVTFVVSDAxWlRhSGRFc1M4UzJSMU1OSGg4dlA0NA?oc=5",
+      "description": "JTBC · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "땅꺼짐 우려 땐 안전조치 의무화…부승찬 의원 개정안 발의 - 용인시민신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11czVsSEJ1cGtWdjhNSjMzUDBYcFpYRjZ3c0dscmltWV9DeEROblFEeEx4dXVXMGl2Z0VTSE5VYmwwU3hLUTNGZDBIOUprenBBaGY4a3I4dDAwVU1xdTIycjZ3SWw3TTQyVkNxWQ?oc=5",
+      "description": "용인시민신문 · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "지자체 ‘책임 핑퐁’ 차단해 땅꺼짐 사고 막는다. 부승찬 의원, ‘지하안전법’ 개정안 대표발의 - 검경일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYeG5oU0I3Ql9YbV8zMUlPTHBlNF94dUFsckxCVmdEcUpZRGd6TERIWC1GdmFLZGdScWswcDd4RUdrcnJXaFNOUkc3YXpZWHJzeW81eEZJQXk1Rk1nU2hVeXBBZFJyU0k?oc=5",
+      "description": "검경일보 · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "title": "‘땅꺼짐’ 사고 재발 막는다…지자체 안전조치 명령·이행점검 의무화 추진 - https://www.newscenterkorea.com/",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55b05SZjF6ckFhT3V3QVdVRDR3VkF1MWZxbk85UHI5VTlRRmlZNGJIVUVXZ3ZQWk5MQ1BESWdiZ2pGRTc4d09UQjd0MXM2ZFViVHBZMXQ3SjFmXzNBSlp4ckxaSlZ2V0JrVWwxMGpSMDljZw?oc=5",
+      "description": "https://www.newscenterkorea.com/ · 2026-12-31 — 클릭하여 원문을 확인하세요.",
+      "date": "2026-12-31",
+      "type": "news"
     }
   ],
-  "updated_at": "2027-01-02T00:39:57.454788"
+  "updated_at": "2027-01-02T07:10:50.857862"
 }
